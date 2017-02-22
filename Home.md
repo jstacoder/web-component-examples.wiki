@@ -9,8 +9,8 @@ examples to implement:
 
 librarys to implement:  
 
-- react   
-- angular1/2  
-- polymer  
-- skateJs  
-- x-tag
+- [ ] react   
+- [ ] angular1/2  
+- [ ] polymer  
+- [ ] skateJs  
+- [ ] x-tag
